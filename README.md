@@ -11,7 +11,7 @@ A simple, terminal-based Expense Tracker application built using Python. This pr
 ## Built With
 - **Language:** Python 3.14.4
 - **IDE:** Visual Studio Code (VS Code)
-- **Core Concepts Used:** While loops, control flow, functions, dictionaries, lists, and error handling (`try-except`).
+- **Core Concepts Used:** While loops, decision making statement, dictionaries, lists.
 
 ## How to Run
 1. Clone this repository or download the source code.
