@@ -48,7 +48,7 @@ while True:
     elif choice == 'c':
         total = 0
         for each_expense2 in Expenses:
-            total = total + each_expense2['amount'].sum()
+            total = total + each_expense2['amount']
         
         print(f"Total Spending: {total}")
 
