@@ -19,4 +19,5 @@ A simple, terminal-based Expense Tracker application built using Python. This pr
 3. Run the main Python script in your terminal.
 
 ## Next Steps
-Currently focusing on the Data Analytics phase of my course. Future updates will include migrating the internal data structures to **Pandas DataFrames** and exporting data to `.csv` sheets for deep analytical insights.
+Currently focusing on the Data Analytics phase of my course. Future updates will include migrating the internal data structures to **Pandas DataFrames** and exporting data to .csv
+sheets for deep analytical insights.
